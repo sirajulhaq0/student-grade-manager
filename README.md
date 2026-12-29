@@ -16,3 +16,4 @@ g++ -std=c++17 -o grade_manager main.cpp
 
 ## Grade Scale
 A: 80+, B: 70+, C: 60+, D: 50+, F: below 50
+Grade display shows letter grade with marks.
